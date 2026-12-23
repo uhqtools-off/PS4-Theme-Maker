@@ -1,6 +1,6 @@
 <div align="center">
 
-# PKG Maker
+# Theme maker
 
 ### Create your own PlayStation 4 themes.
 
