@@ -8,10 +8,10 @@ A Windows application designed to create custom PS4 themes and export them as PK
 
 <br>
 
-<a href="https://discord.gg/TON-INVITATION">
+<a href="https://discord.gg/DVXgM7xz7Z">
   <img src="https://img.shields.io/badge/Discord-Join%20our%20server-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join Discord">
 </a>
-<a href="https://github.com/TON-PSEUDO/PKG-Maker">
+<a href="https://github.com/uhqtools-off/PS4-Theme-Maker">
   <img src="https://img.shields.io/badge/GitHub-Repository-24292f?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 </a>
 
